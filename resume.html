@@ -1,13 +1,45 @@
-<!DOCTYPE html>
-
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Robotics-first resume for Elton Lobo, safety controls and mechanical engineering." name="description"/><meta content="#f8faf9" name="theme-color"/><title>Resume | Elton Lobo</title><link href="styles.css" rel="stylesheet"/></head><body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation" class="nav"><a class="brand" href="index.html"><span class="brand-mark">EL</span><span>Elton Lobo</span></a><div class="navlinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a aria-current="page" class="nav-resume" href="resume.html">Resume ↗</a><a class="nav-contact" href="mailto:elobo@andrew.cmu.edu">Contact ↗</a></div></nav></header><main id="main"><div class="resume-toolbar no-print"><div><h1>Resume</h1><p class="muted">Robot safety, controls, robot learning and mechanical engineering.</p></div><a class="btn" href="resume.pdf" rel="noopener noreferrer" target="_blank">Download PDF ↓</a></div><article class="resume-paper"><div class="resume-top"><div><h1>Elton Lobo</h1><p style="font-weight:800;color:#1b6771;margin:2px 0 0">Robotics | Humanoid Safety | Controls | Mechanical Engineering</p></div><div class="contact-links"><a href="mailto:elobo@andrew.cmu.edu">elobo@andrew.cmu.edu</a><br/><a href="https://www.linkedin.com/in/eltlobo/">linkedin.com/in/eltlobo</a><br/><a href="https://github.com/eilobo">github.com/eilobo</a></div></div>
-<p class="summary-line">Mechanical engineer and CMU research master's student focused on safe robotics, humanoid control, simulation-based evaluation and robot learning. Brings industrial product-development experience and a strong physical-systems foundation.</p>
-<h2>Technical skills</h2><p class="skills"><b>Robotics &amp; controls:</b> Safety filters, SSA, MuJoCo, SPARK, simulation analysis, optimization, robot kinematics, model-based control, robot learning.<br/><b>Programming &amp; analysis:</b> Python, MATLAB, C/C++, OpenCV, YOLOv8, homography, experimental design, statistics, data visualization.<br/><b>Mechanical engineering:</b> SolidWorks, CAD, ANSYS/FEA, mechanical product design, testing and validation.</p>
-<h2>Robotics research &amp; selected projects</h2>
-<div class="entry"><h3>Context-Dependent Safety Parameter Guidance | Robotics Safety Research</h3><ul><li>Structured corridor and crossing simulations to evaluate safety-filter parameters across distinct task contexts and operating conditions.</li><li>Consolidated manually tuned, CMA-ES and SPSA baselines; audited duplicated scenario definitions, inconsistent rollout horizons and target quality.</li><li>Defined comparisons between fixed and context-dependent parameter selection, preserving separate held-out evaluations before model training.</li></ul></div>
-<div class="entry"><h3>Humanoid Robot Safety Filtering | Unitree G1, MuJoCo and SPARK</h3><ul><li>Evaluated Basic SSA, Relaxed SSA and P-SSA behavior in simulated Unitree G1 corridor environments.</li><li>Analyzed 18 simulation runs across filter configurations using clearance, constraint violations and goal-distance metrics to study safety versus task completion.</li></ul></div>
-<div class="entry"><h3>Contact-Rich Snake-Robot Control | Model-Based and Learning-Based Methods</h3><ul><li>Contributed to a team research plan for anchoring, reaching and re-anchoring, with analytical, MPC and learning-augmented baseline comparisons.</li><li>Defined evaluation directions for stability and controlled locomotion; project development remains ongoing.</li></ul></div>
-<h2>Professional engineering experience</h2>
-<div class="entry"><h3>Century Mechanical Systems Group | Mechanical Engineer / Senior Mechanical Engineer, Product Development</h3><ul><li>Contributed to development and certification of 5+ HVAC products, including analysis and support for 10+ successful fire-resistance tests.</li><li>Produced 50+ engineering drawings and technical documents and supported new product introduction, manufacturing and certification.</li><li>Coordinated HVAC component-localization efforts associated with approximately $150,000 annual savings.</li></ul></div>
-<div class="entry"><h3>Perfect Industries | HVAC Design Engineer</h3><ul><li>Performed building heat-load calculations, ductwork sizing, equipment selection and HVAC layout design to applicable standards.</li></ul></div>
-<h2>Education</h2><div class="education"><div><h3>Carnegie Mellon University</h3><p>M.S. in Mechanical Engineering, Research Track</p></div><div><h3>Sardar Vallabhbhai National Institute of Technology</h3><p>B.Tech in Mechanical Engineering</p></div></div></article></main><footer><div class="footer-inner"><span>Elton Lobo <span aria-hidden="true">·</span> Robotics, Controls &amp; Mechanical Engineering</span><span><a href="mailto:elobo@andrew.cmu.edu">Email</a>   <a href="https://www.linkedin.com/in/eltlobo/" rel="noopener noreferrer" target="_blank">LinkedIn</a>   <a href="https://github.com/eilobo" rel="noopener noreferrer" target="_blank">GitHub</a></span></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Elton Lobo's résumé.">
+<meta name="theme-color" content="#f7f6f2">
+<title>Résumé | Elton Lobo</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.resume-viewer-wrap{padding:34px 0 54px}
+.resume-viewer-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+.resume-viewer-heading h1{margin:0;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em}
+.resume-viewer-heading p{margin:5px 0 0;color:var(--muted,#526570)}
+.resume-download{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;background:var(--dark,#102b36);color:#fff;font-weight:700}
+.resume-pdf-frame{display:block;width:100%;height:calc(100vh - 235px);min-height:720px;border:1px solid var(--line,#d7ddd9);border-radius:14px;background:#fff}
+.resume-fallback{margin:12px 0 0;color:var(--muted,#526570)}
+@media(max-width:700px){.resume-viewer-wrap{padding-top:24px}.resume-pdf-frame{height:78vh;min-height:560px}}
+</style>
+</head>
+<body class="site-v5">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header-v5">
+  <div class="wrap">
+    <div class="nav nav-v5">
+      <a class="brand" href="index.html">Elton Lobo<small>Robotics · Mechanical Engineering</small></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#all-projects">Projects</a>
+        <a href="about.html">About</a>
+        <a class="nav-cta" href="resume.pdf" aria-current="page">Résumé <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="wrap resume-viewer-wrap" id="main">
+  <div class="resume-viewer-heading">
+    <div><p class="eyebrow-v5">ELTON LOBO</p><h1>Résumé</h1><p>View or download the attached résumé.</p></div>
+    <a class="resume-download" href="resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+  </div>
+  <iframe class="resume-pdf-frame" title="Elton Lobo résumé" src="resume.pdf#view=FitH"></iframe>
+  <p class="resume-fallback">If the preview does not appear, <a href="resume.pdf">open the PDF directly</a>.</p>
+</main>
+</body>
+</html>
