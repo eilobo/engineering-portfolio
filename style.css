@@ -407,3 +407,15 @@ body.site-v5{background:var(--paper);color:var(--ink);font-size:16px;line-height
 .site-v5 .project-image-v5:focus-visible,.site-v5 a:focus-visible{outline:3px solid #18717a;outline-offset:3px}
 @media(max-width:900px){.site-v5 .work-grid-v5{gap:34px 23px}.site-v5 .result-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.site-v5 .design-grid,.site-v5 .case-hero.hvac-before-after-v6{grid-template-columns:1fr}.site-v5 .project-pagination{grid-template-columns:1fr;gap:10px}.site-v5 .project-pagination .project-all{grid-row:1}.site-v5 .project-pagination .project-next{align-items:flex-start;text-align:left;grid-row:2}.site-v5 .project-pagination a{padding:13px 15px}.site-v5 .hvac-before-after-v6 img{height:auto;max-height:360px}.site-v5 .work-grid-v5{gap:30px}.site-v5 .result-grid{gap:12px}}
+
+/* Accessible numerical benchmark evidence, with horizontal scrolling on small screens. */
+.site-v5 .metric-section{padding-top:8px;margin-bottom:34px}
+.site-v5 .metric-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.site-v5 .metric-table{border-collapse:collapse;width:100%;min-width:570px;text-align:left;font-size:.88rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.site-v5 .metric-table caption{caption-side:bottom;text-align:left;padding:12px 18px;color:var(--muted);font-size:.79rem}
+.site-v5 .metric-table th,.site-v5 .metric-table td{padding:13px 18px;border-bottom:1px solid var(--line)}
+.site-v5 .metric-table thead{background:#edf1ee;text-transform:none}
+.site-v5 .metric-table tbody th{font-weight:600}
+.site-v5 .metric-table .best-result{background:#e7f2ed}
+.site-v5 .metric-table .best-result td:nth-child(3),.site-v5 .metric-table .best-result td:nth-child(4){color:var(--green);font-weight:750}
+@media(max-width:700px){.site-v5 .metric-table th,.site-v5 .metric-table td{padding:10px 12px}}
