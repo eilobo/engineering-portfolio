@@ -359,3 +359,51 @@ body.site-v5{background:var(--paper);color:var(--ink);font-size:16px;line-height
 .site-v5 .sole-kinematic-gallery-v6 .gif-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#172b3b;border-radius:10px}
 .site-v5 .sole-kinematic-gallery-v6 .video-card video{aspect-ratio:4/3}
 @media(max-width:700px){.site-v5 .case-hero.bio-observation-pair,.site-v5 .case-hero.hvac-before-after-v6,.site-v5 .sole-kinematic-gallery-v6{grid-template-columns:1fr}}
+
+
+/* Portfolio refinements: a single project sequence, readable evidence, and clearer navigation. */
+.anchor-offset{display:block;position:relative;top:-85px;visibility:hidden}
+.site-v5 .work-grid-v5{gap:42px 32px}
+.site-v5 .project-image-v5{aspect-ratio:16/9}
+.site-v5 .project-copy-v5 h3{line-height:1.2}
+.site-v5 .project-copy-v5 p{max-width:62ch}
+.site-v5 .project-link-v5{display:inline-flex;align-self:flex-start}
+.site-v5 .project-pagination{display:grid;grid-template-columns:minmax(0,1fr) minmax(112px,.32fr) minmax(0,1fr);gap:16px;align-items:stretch;padding-top:24px;margin-top:42px}
+.site-v5 .project-pagination a{padding:14px 17px;border:1px solid var(--line);border-radius:11px;background:#fff;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:5px;line-height:1.45}
+.site-v5 .project-pagination a:hover{border-color:var(--green);background:#edf1ee}
+.site-v5 .project-pagination a span{font-size:.76rem;color:var(--green);font-weight:700}
+.site-v5 .project-pagination strong{font-size:.96rem;color:var(--ink);overflow-wrap:anywhere}
+.site-v5 .project-pagination .project-next{text-align:right;align-items:flex-end}
+.site-v5 .project-pagination .project-all{text-align:center;align-items:center}
+.site-v5 .project-pagination .project-count{color:var(--muted);font-size:.7rem}
+.site-v5 .contribution-list{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+.site-v5 .contribution-list li{font-size:.9rem;line-height:1.65;color:#4e6069;padding-left:14px;position:relative;overflow-wrap:anywhere}
+.site-v5 .contribution-list li:before{content:"";width:5px;height:5px;background:var(--green);border-radius:50%;position:absolute;left:0;top:.72em}
+.site-v5 .case-body aside h3{margin:0 0 15px;line-height:1.3}
+.site-v5 .case-body article>p+p{margin-top:14px}
+.site-v5 .text-link{color:var(--green);text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.site-v5 .case-hero.hvac-before-after-v6{display:grid;align-items:stretch}
+.site-v5 .hvac-before-after-v6 figure{margin:0;justify-content:flex-start}
+.site-v5 .hvac-before-after-v6 img{width:100%;height:clamp(210px,27vw,380px);max-height:none;object-fit:contain;background:#eff1ed}
+.site-v5 .hvac-before-after-v6 .caption{flex:1}
+.site-v5 .hvac-detail img{max-height:330px;object-fit:contain}
+.site-v5 .sole-design{padding-top:8px;margin-bottom:12px}
+.site-v5 .design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.site-v5 .design-figure,.site-v5 .sole-results .chart{margin:0;overflow:hidden;border:1px solid #dbe2dd;border-radius:10px;background:#fff;display:flex;flex-direction:column}
+.site-v5 .design-figure img{width:100%;aspect-ratio:1.26;object-fit:contain;background:#fff;padding:8px}
+.site-v5 .design-figure .caption,.site-v5 .sole-results .caption{border-top:1px solid #e1e6e2;padding:12px 14px;font-size:.83rem;line-height:1.55;flex:1}
+.site-v5 .figure-source{font-size:.76rem;color:var(--muted);line-height:1.6;margin-top:12px}
+.site-v5 .sole-results{margin:12px 0 20px;padding-top:20px}
+.site-v5 .result-legend{display:flex;gap:20px;flex-wrap:wrap;margin:8px 0 15px;color:var(--ink);font-size:.8rem;font-weight:650}
+.site-v5 .result-legend span{display:inline-flex;align-items:center;gap:7px}
+.site-v5 .legend-swatch{width:12px;height:12px;border-radius:2px;display:inline-block}
+.site-v5 .legend-swatch.baseline{background:#9ba9b0}
+.site-v5 .legend-swatch.adaptive{background:#137b86}
+.site-v5 .result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.site-v5 .sole-results .chart img{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;padding:16px 10px;background:#fff}
+.site-v5 .sole-kinematic-single{max-width:760px;margin-inline:auto;grid-template-columns:minmax(0,1fr)}
+.site-v5 .sole-kinematic-single video{max-height:460px}
+.site-v5 .caption{color:#536972}
+.site-v5 .project-image-v5:focus-visible,.site-v5 a:focus-visible{outline:3px solid #18717a;outline-offset:3px}
+@media(max-width:900px){.site-v5 .work-grid-v5{gap:34px 23px}.site-v5 .result-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.site-v5 .design-grid,.site-v5 .case-hero.hvac-before-after-v6{grid-template-columns:1fr}.site-v5 .project-pagination{grid-template-columns:1fr;gap:10px}.site-v5 .project-pagination .project-all{grid-row:1}.site-v5 .project-pagination .project-next{align-items:flex-start;text-align:left;grid-row:2}.site-v5 .project-pagination a{padding:13px 15px}.site-v5 .hvac-before-after-v6 img{height:auto;max-height:360px}.site-v5 .work-grid-v5{gap:30px}.site-v5 .result-grid{gap:12px}}
